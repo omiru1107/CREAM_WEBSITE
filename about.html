@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | OMI</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        cream: '#F5F5F0',
+                        dark: '#1a1a1a',
+                        bronze: '#cd7f32',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-serif font-bold text-dark tracking-tighter">OMI<span
+                    class="text-gold">.</span></a>
+
+            <div class="hidden md:flex space-x-12 font-medium text-sm tracking-widest uppercase">
+                <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+                <a href="products.html" class="hover:text-gold transition-colors">Products</a>
+                <a href="about.html" class="text-gold font-bold">Our Story</a>
+                <a href="contact.html" class="hover:text-gold transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button class="relative hover:text-gold transition-colors">
+                    <i class="ri-shopping-bag-line text-xl"></i>
+                    <span
+                        class="absolute -top-1 -right-2 bg-gold text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <div class="md:hidden text-2xl cursor-pointer" id="menu-btn">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-md border-t border-gray-100 hidden flex-col items-center py-8 space-y-6 shadow-xl"
+            id="mobile-menu">
+            <a href="index.html" class="text-lg hover:text-gold">Home</a>
+            <a href="products.html" class="text-lg hover:text-gold">Products</a>
+            <a href="about.html" class="text-lg hover:text-gold">Our Story</a>
+            <a href="contact.html" class="text-lg hover:text-gold">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="h-[60vh] relative flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1571781565036-d3f752796740?q=80&w=2574&auto=format&fit=crop"
+                alt="Spa Background" class="w-full h-full object-cover brightness-50">
+        </div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6" data-aos="zoom-in">Our Story</h1>
+            <p class="text-xl font-light tracking-wide italic" data-aos="fade-up" data-aos-delay="200">Where Nature
+                Meets Luxury</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <section class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2" data-aos="fade-right">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-20 h-20 border-t-2 border-l-2 border-gold"></div>
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=2572&auto=format&fit=crop"
+                        alt="Founder" class="rounded shadow-xl w-full">
+                    <div class="absolute -bottom-4 -right-4 w-20 h-20 border-b-2 border-r-2 border-gold"></div>
+                </div>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <h2 class="text-4xl font-serif font-bold mb-6 text-dark">Crafted with <span
+                        class="text-gold italic">Passion</span></h2>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    OMI was born from a simple belief: skincare should be a ritual, not a routine. We scour the globe
+                    for the rarest, most potent organic ingredients—from the saffron fields of Kashmir to the manuka
+                    honey of New Zealand.
+                </p>
+                <p class="text-gray-600 mb-6 leading-relaxed">
+                    Founded in 2024, our mission is to provide luxurious, effective skincare that honors both your skin
+                    and the environment. Every jar of OMI cream is hand-poured in small batches to ensure maximum
+                    potency and freshness.
+                </p>
+                <div class="grid grid-cols-2 gap-4 mt-8">
+                    <div class="text-center p-6 border border-gray-100 rounded bg-cream/30">
+                        <i class="ri-leaf-line text-3xl text-gold mb-2 block"></i>
+                        <span class="font-bold text-dark">Cruelty Free</span>
+                    </div>
+                    <div class="text-center p-6 border border-gray-100 rounded bg-cream/30">
+                        <i class="ri-recycle-line text-3xl text-gold mb-2 block"></i>
+                        <span class="font-bold text-dark">Sustainable</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Parallax -->
+    <section class="py-32 px-6 bg-fixed bg-cover bg-center relative"
+        style="background-image: url('https://images.unsplash.com/photo-1596755389378-c31d21fd1273?q=80&w=2675&auto=format&fit=crop');">
+        <div class="absolute inset-0 bg-black/60"></div>
+        <div class="relative z-10 max-w-4xl mx-auto text-center text-white">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-10" data-aos="fade-up">Our Philosophy</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 border border-white/20 backdrop-blur-sm rounded hover:bg-white/10 transition-colors"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold mb-4 text-gold">Purity</h3>
+                    <p class="text-sm text-gray-300">No parabens. No sulfates. Just pure, unadulterated botanical power.
+                    </p>
+                </div>
+                <div class="p-8 border border-white/20 backdrop-blur-sm rounded hover:bg-white/10 transition-colors"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold mb-4 text-gold">Potency</h3>
+                    <p class="text-sm text-gray-300">High concentrations of active ingredients for visible, lasting
+                        results.</p>
+                </div>
+                <div class="p-8 border border-white/20 backdrop-blur-sm rounded hover:bg-white/10 transition-colors"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-xl font-bold mb-4 text-gold">Luxury</h3>
+                    <p class="text-sm text-gray-300">An experience that delights the senses and elevates your daily
+                        life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 px-6 mt-0">
+        <div class="max-w-7xl mx-auto text-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-white mb-4 block tracking-tighter">OMI<span
+                    class="text-gold">.</span></a>
+            <p class="text-gray-500 text-sm">&copy; 2024 OMI Skincare.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

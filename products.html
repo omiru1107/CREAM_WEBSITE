@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | OMI</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        cream: '#F5F5F0',
+                        dark: '#1a1a1a',
+                        bronze: '#cd7f32',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navigation (Duplicated for simplicity in static site) -->
+    <nav class="fixed w-full z-50 glass" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-serif font-bold text-dark tracking-tighter">OMI<span
+                    class="text-gold">.</span></a>
+
+            <div class="hidden md:flex space-x-12 font-medium text-sm tracking-widest uppercase">
+                <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+                <a href="products.html" class="text-gold font-bold">Products</a>
+                <a href="about.html" class="hover:text-gold transition-colors">Our Story</a>
+                <a href="contact.html" class="hover:text-gold transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button class="relative hover:text-gold transition-colors">
+                    <i class="ri-shopping-bag-line text-xl"></i>
+                    <span
+                        class="absolute -top-1 -right-2 bg-gold text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <div class="md:hidden text-2xl cursor-pointer" id="menu-btn">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-md border-t border-gray-100 hidden flex-col items-center py-8 space-y-6 shadow-xl"
+            id="mobile-menu">
+            <a href="index.html" class="text-lg hover:text-gold">Home</a>
+            <a href="products.html" class="text-lg hover:text-gold">Products</a>
+            <a href="about.html" class="text-lg hover:text-gold">Our Story</a>
+            <a href="contact.html" class="text-lg hover:text-gold">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="pt-32 pb-16 px-6 text-center bg-cream relative overflow-hidden">
+        <div
+            class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/white-diamond.png')]">
+        </div>
+        <h1 class="text-5xl font-serif font-bold mb-4" data-aos="fade-down">The Collection</h1>
+        <p class="text-gray-500 max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+            Discover our range of premium organic creams, meticulously crafted to transform your skincare ritual.
+        </p>
+    </header>
+
+    <!-- Product Grid -->
+    <section class="py-16 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- Product 1 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group relative border border-gray-100"
+                data-aos="fade-up">
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100 relative">
+                    <span
+                        class="absolute top-4 left-4 bg-gold text-white text-xs font-bold px-3 py-1 uppercase tracking-wider z-10">Best
+                        Seller</span>
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1887&auto=format&fit=crop"
+                        alt="Day Radiance"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center space-x-4">
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"
+                            title="Add to Cart"><i class="ri-shopping-cart-2-line"></i></button>
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"
+                            title="Quick View"><i class="ri-eye-line"></i></button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-serif font-bold mb-2">Day Radiance</h3>
+                    <p class="text-gray-500 text-sm mb-4">Hydrating & Protection</p>
+                    <div class="text-gold font-bold text-lg">$45.00</div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group relative border border-gray-100"
+                data-aos="fade-up" data-aos-delay="100">
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100 relative">
+                    <img src="https://images.unsplash.com/photo-1556228720-1961445804e6?q=80&w=2670&auto=format&fit=crop"
+                        alt="Night Repair"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center space-x-4">
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-shopping-cart-2-line"></i></button>
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-eye-line"></i></button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-serif font-bold mb-2">Night Repair</h3>
+                    <p class="text-gray-500 text-sm mb-4">Intensive Restoration</p>
+                    <div class="text-gold font-bold text-lg">$55.00</div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group relative border border-gray-100"
+                data-aos="fade-up" data-aos-delay="200">
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100 relative">
+                    <img src="https://images.unsplash.com/photo-1629198688000-71f23e745b6e?q=80&w=2680&auto=format&fit=crop"
+                        alt="Eye Elixir"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center space-x-4">
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-shopping-cart-2-line"></i></button>
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-eye-line"></i></button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-serif font-bold mb-2">Eye Elixir</h3>
+                    <p class="text-gray-500 text-sm mb-4">Anti-Aging Complex</p>
+                    <div class="text-gold font-bold text-lg">$38.00</div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group relative border border-gray-100"
+                data-aos="fade-up" data-aos-delay="300">
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100 relative">
+                    <span
+                        class="absolute top-4 left-4 bg-black text-white text-xs font-bold px-3 py-1 uppercase tracking-wider z-10">New</span>
+                    <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?q=80&w=2574&auto=format&fit=crop"
+                        alt="Royal Serum"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center space-x-4">
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-shopping-cart-2-line"></i></button>
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-eye-line"></i></button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-serif font-bold mb-2">Royal Serum</h3>
+                    <p class="text-gray-500 text-sm mb-4">Gold Infused</p>
+                    <div class="text-gold font-bold text-lg">$85.00</div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group relative border border-gray-100"
+                data-aos="fade-up" data-aos-delay="400">
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100 relative">
+                    <img src="https://images.unsplash.com/photo-1608248597279-f99d160bfbc8?q=80&w=2670&auto=format&fit=crop"
+                        alt="Hand Luxury"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center space-x-4">
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-shopping-cart-2-line"></i></button>
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-eye-line"></i></button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-serif font-bold mb-2">Hand Luxury</h3>
+                    <p class="text-gray-500 text-sm mb-4">Softening & Healing</p>
+                    <div class="text-gold font-bold text-lg">$25.00</div>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg group relative border border-gray-100"
+                data-aos="fade-up" data-aos-delay="500">
+                <div class="aspect-[4/3] overflow-hidden bg-gray-100 relative">
+                    <img src="https://images.unsplash.com/photo-1615396899839-a9927db42272?q=80&w=2576&auto=format&fit=crop"
+                        alt="Body Silk"
+                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center space-x-4">
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-shopping-cart-2-line"></i></button>
+                        <button
+                            class="bg-white text-dark w-10 h-10 rounded-full flex items-center justify-center hover:bg-gold hover:text-white transition-colors"><i
+                                class="ri-eye-line"></i></button>
+                    </div>
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-serif font-bold mb-2">Body Silk</h3>
+                    <p class="text-gray-500 text-sm mb-4">Full Body Hydration</p>
+                    <div class="text-gold font-bold text-lg">$40.00</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 px-6 border-t border-white/10 mt-12">
+        <div class="max-w-7xl mx-auto text-center">
+            <a href="index.html" class="text-2xl font-serif font-bold text-white mb-4 block tracking-tighter">OMI<span
+                    class="text-gold">.</span></a>
+            <p class="text-gray-500 text-sm">&copy; 2024 OMI Skincare.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

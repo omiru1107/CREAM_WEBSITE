@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMI | Premium Skincare</title>
+    <!-- Tailwind CSS (CDN for standalone usage as requested) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: '#D4AF37',
+              cream: '#F5F5F0',
+              dark: '#1a1a1a',
+              bronze: '#cd7f32',
+            },
+            fontFamily: {
+              sans: ['Outfit', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body class="bg-cream text-gray-800 antialiased selection:bg-gold selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-serif font-bold text-dark tracking-tighter">OMI<span class="text-gold">.</span></a>
+            
+            <div class="hidden md:flex space-x-12 font-medium text-sm tracking-widest uppercase">
+                <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+                <a href="products.html" class="hover:text-gold transition-colors">Products</a>
+                <a href="about.html" class="hover:text-gold transition-colors">Our Story</a>
+                <a href="contact.html" class="hover:text-gold transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button class="relative hover:text-gold transition-colors">
+                    <i class="ri-shopping-bag-line text-xl"></i>
+                    <span class="absolute -top-1 -right-2 bg-gold text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <div class="md:hidden text-2xl cursor-pointer" id="menu-btn">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-md border-t border-gray-100 hidden flex-col items-center py-8 space-y-6 shadow-xl" id="mobile-menu">
+             <a href="index.html" class="text-lg hover:text-gold">Home</a>
+             <a href="products.html" class="text-lg hover:text-gold">Products</a>
+             <a href="about.html" class="text-lg hover:text-gold">Our Story</a>
+             <a href="contact.html" class="text-lg hover:text-gold">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <!-- Using a high quality Unsplash Placeholder since generation failed -->
+            <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=2574&auto=format&fit=crop" alt="OMI Cream Background" class="w-full h-full object-cover opacity-90 brightness-75">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-cream"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6" data-aos="fade-up" data-aos-duration="1000">
+            <span class="text-gold tracking-[0.3em] uppercase text-sm font-bold mb-4 block">Premium Skincare</span>
+            <h1 class="text-6xl md:text-8xl font-serif font-bold text-white mb-6 drop-shadow-lg">
+                Reveal Your <br><span class="italic font-light text-gold">Natural Glow</span>
+            </h1>
+            <p class="text-gray-200 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light">
+                Experience the luxury of OMI. Handcrafted organic creams designed to rejuvenate and nourish heavily.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="products.html" class="px-10 py-4 bg-gold text-white font-bold tracking-wider hover:bg-white hover:text-gold transition-all duration-300 rounded-none transform hover:-translate-y-1 shadow-lg">SHOP NOW</a>
+                <a href="about.html" class="px-10 py-4 glass text-white font-bold tracking-wider hover:bg-white hover:text-gold transition-all duration-300 rounded-none">DISCOVER MORE</a>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute bottom-10 right-10 hidden md:block animate-bounce delay-700">
+            <i class="ri-arrow-down-line text-white text-3xl"></i>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <div data-aos="fade-up" data-aos-delay="0">
+                <div class="w-20 h-20 mx-auto bg-cream rounded-full flex items-center justify-center mb-6 text-gold text-3xl">
+                    <i class="ri-plant-line"></i>
+                </div>
+                <h3 class="text-xl font-serif font-bold mb-3">100% Organic</h3>
+                <p class="text-gray-500 leading-relaxed">Sourced from the finest natural ingredients, free from harmful chemicals.</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="200">
+                <div class="w-20 h-20 mx-auto bg-cream rounded-full flex items-center justify-center mb-6 text-gold text-3xl">
+                    <i class="ri-flask-line"></i>
+                </div>
+                <h3 class="text-xl font-serif font-bold mb-3">Dermatologist Tested</h3>
+                <p class="text-gray-500 leading-relaxed">Clinically proven to be safe and effective for all skin types.</p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="400">
+                <div class="w-20 h-20 mx-auto bg-cream rounded-full flex items-center justify-center mb-6 text-gold text-3xl">
+                    <i class="ri-star-line"></i>
+                </div>
+                <h3 class="text-xl font-serif font-bold mb-3">Premium Quality</h3>
+                <p class="text-gray-500 leading-relaxed">Luxury you can feel. Crafted for perfection and radiance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Seller Section -->
+    <section class="py-24 px-6 bg-cream relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gold/5 skew-x-12 transform translate-x-20"></div>
+        
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
+            <div class="md:w-1/2 relative" data-aos="fade-right">
+                <div class="absolute inset-0 bg-gold rounded-full filter blur-[100px] opacity-20"></div>
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1887&auto=format&fit=crop" alt="OMI Gold Cream" class="relative z-10 w-full rounded-2xl shadow-2xl float-animation">
+            </div>
+            
+            <div class="md:w-1/2" data-aos="fade-left">
+                <span class="text-gold tracking-widest uppercase font-bold text-sm mb-2 block">Our Masterpiece</span>
+                <h2 class="text-5xl font-serif font-bold mb-6 text-dark leading-tight">The OMI <br> Gold Revitalizer</h2>
+                <p class="text-gray-600 mb-8 leading-relaxed text-lg">
+                    Infused with 24k gold particles and rare botanical extracts, our signature cream restores elasticity and brings a youthful glow to your skin instantly.
+                </p>
+                
+                <div class="grid grid-cols-2 gap-6 mb-10">
+                    <div>
+                        <h4 class="text-3xl font-serif font-bold text-dark">5k+</h4>
+                        <p class="text-sm text-gray-500 uppercase tracking-wider">Happy Customers</p>
+                    </div>
+                    <div>
+                        <h4 class="text-3xl font-serif font-bold text-dark">4.9</h4>
+                        <p class="text-sm text-gray-500 uppercase tracking-wider">Rating</p>
+                    </div>
+                </div>
+
+                <a href="products.html" class="inline-block px-12 py-4 btn-primary text-white font-bold rounded shadow-lg uppercase tracking-wider">
+                    Buy Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-24 px-6 bg-dark text-white text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        <div class="max-w-3xl mx-auto relative z-10">
+            <h2 class="text-4xl font-serif mb-6">Join the OMI Family</h2>
+            <p class="text-gray-400 mb-10">Subscribe to receive exclusive offers, skincare tips, and early access to new products.</p>
+            <form class="flex flex-col md:flex-row gap-4 justify-center">
+                <input type="email" placeholder="Enter your email" class="px-6 py-4 bg-white/10 border border-white/20 text-white placeholder-gray-400 focus:outline-none focus:border-gold w-full md:w-96 rounded">
+                <button type="submit" class="px-8 py-4 bg-gold text-white font-bold uppercase tracking-wider hover:bg-white hover:text-dark transition-colors rounded">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div>
+                <a href="#" class="text-3xl font-serif font-bold text-white mb-6 block tracking-tighter">OMI<span class="text-gold">.</span></a>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Premium skincare designed for the modern individual. Embrace your beauty with nature's finest ingredients.
+                </p>
+            </div>
+            
+            <div>
+                <h4 class="text-lg font-bold mb-6">Shop</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-gold transition-colors">All Products</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Face Creams</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Serums</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Gift Sets</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-6">Support</h4>
+                <ul class="space-y-4 text-gray-400 text-sm">
+                    <li><a href="#" class="hover:text-gold transition-colors">Contact Us</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">FAQ</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Shipping & Returns</a></li>
+                    <li><a href="#" class="hover:text-gold transition-colors">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-6">Follow Us</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition-all">
+                        <i class="ri-instagram-line"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition-all">
+                        <i class="ri-facebook-fill"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-gray-700 flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition-all">
+                        <i class="ri-twitter-x-line"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-gray-800 text-center text-gray-600 text-sm">
+            &copy; 2024 OMI Skincare. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

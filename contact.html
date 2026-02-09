@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | OMI</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        cream: '#F5F5F0',
+                        dark: '#1a1a1a',
+                        bronze: '#cd7f32',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body class="bg-cream text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-serif font-bold text-dark tracking-tighter">OMI<span
+                    class="text-gold">.</span></a>
+
+            <div class="hidden md:flex space-x-12 font-medium text-sm tracking-widest uppercase">
+                <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+                <a href="products.html" class="hover:text-gold transition-colors">Products</a>
+                <a href="about.html" class="hover:text-gold transition-colors">Our Story</a>
+                <a href="contact.html" class="text-gold font-bold">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button class="relative hover:text-gold transition-colors">
+                    <i class="ri-shopping-bag-line text-xl"></i>
+                    <span
+                        class="absolute -top-1 -right-2 bg-gold text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <div class="md:hidden text-2xl cursor-pointer" id="menu-btn">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-md border-t border-gray-100 hidden flex-col items-center py-8 space-y-6 shadow-xl"
+            id="mobile-menu">
+            <a href="index.html" class="text-lg hover:text-gold">Home</a>
+            <a href="products.html" class="text-lg hover:text-gold">Products</a>
+            <a href="about.html" class="text-lg hover:text-gold">Our Story</a>
+            <a href="contact.html" class="text-lg hover:text-gold">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-32 pb-16 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+
+            <!-- Contact Info -->
+            <div class="pt-8" data-aos="fade-right">
+                <h1 class="text-5xl font-serif font-bold mb-6 text-dark leading-tight">We'd love to <br>hear from <span
+                        class="text-gold italic">you</span>.</h1>
+                <p class="text-gray-500 mb-12 text-lg">Whether you have a question about our ingredients, shipping, or
+                    just want to say hello, we are here for you.</p>
+
+                <div class="space-y-8">
+                    <div class="flex items-start">
+                        <div
+                            class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-gold text-xl shadow-sm mr-6 shrink-0">
+                            <i class="ri-map-pin-line"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-dark text-lg mb-1">Our Studio</h4>
+                            <p class="text-gray-500 leading-relaxed">No. 123, Lotus Road, <br>Colombo 07, Sri Lanka</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div
+                            class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-gold text-xl shadow-sm mr-6 shrink-0">
+                            <i class="ri-mail-send-line"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-dark text-lg mb-1">Email Us</h4>
+                            <p class="text-gray-500">hello@omicreams.com</p>
+                            <p class="text-gray-500">support@omicreams.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div
+                            class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-gold text-xl shadow-sm mr-6 shrink-0">
+                            <i class="ri-phone-line"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-dark text-lg mb-1">Call Us</h4>
+                            <p class="text-gray-500">+94 77 123 4567</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 flex space-x-4">
+                    <a href="#"
+                        class="w-12 h-12 border border-gray-300 rounded-full flex items-center justify-center text-gray-500 hover:bg-gold hover:text-white hover:border-gold transition-colors">
+                        <i class="ri-instagram-line text-lg"></i>
+                    </a>
+                    <a href="#"
+                        class="w-12 h-12 border border-gray-300 rounded-full flex items-center justify-center text-gray-500 hover:bg-gold hover:text-white hover:border-gold transition-colors">
+                        <i class="ri-facebook-fill text-lg"></i>
+                    </a>
+                    <a href="#"
+                        class="w-12 h-12 border border-gray-300 rounded-full flex items-center justify-center text-gray-500 hover:bg-gold hover:text-white hover:border-gold transition-colors">
+                        <i class="ri-whatsapp-line text-lg"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div class="bg-white p-10 rounded-2xl shadow-xl border border-gray-100 relative overflow-hidden"
+                data-aos="fade-left">
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-gold/10 rounded-full blur-3xl"></div>
+
+                <h3 class="text-2xl font-serif font-bold mb-8 text-dark">Send a Message</h3>
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-wide">First
+                                Name</label>
+                            <input type="text"
+                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded focus:bg-white focus:border-gold focus:ring-1 focus:ring-gold outline-none transition-colors"
+                                placeholder="John">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-wide">Last
+                                Name</label>
+                            <input type="text"
+                                class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded focus:bg-white focus:border-gold focus:ring-1 focus:ring-gold outline-none transition-colors"
+                                placeholder="Doe">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-wide">Email</label>
+                        <input type="email"
+                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded focus:bg-white focus:border-gold focus:ring-1 focus:ring-gold outline-none transition-colors"
+                            placeholder="john@example.com">
+                    </div>
+
+                    <div>
+                        <label
+                            class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-wide">Subject</label>
+                        <select
+                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded focus:bg-white focus:border-gold focus:ring-1 focus:ring-gold outline-none transition-colors">
+                            <option>General Inquiry</option>
+                            <option>Order Status</option>
+                            <option>Wholesale</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label
+                            class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-wide">Message</label>
+                        <textarea rows="4"
+                            class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded focus:bg-white focus:border-gold focus:ring-1 focus:ring-gold outline-none transition-colors resize-none"
+                            placeholder="How can we help you?"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full py-4 bg-gold text-white font-bold uppercase tracking-widest hover:bg-dark transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8 px-6 border-t border-white/10 mt-auto">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-sm mb-4 md:mb-0">&copy; 2024 OMI Skincare.</p>
+            <div class="flex space-x-6 text-sm text-gray-500">
+                <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
